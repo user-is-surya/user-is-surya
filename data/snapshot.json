@@ -6,26 +6,6 @@
  },
  "repos": [
   {
-   "name": "user-is-surya",
-   "full": "user-is-surya/user-is-surya",
-   "description": null,
-   "language": "Python",
-   "stars": 0,
-   "forks": 0,
-   "topics": [],
-   "homepage": "",
-   "pushed_at": "2026-11-30T12:41:54Z",
-   "fork": false,
-   "archived": false,
-   "private": false,
-   "url": "https://github.com/user-is-surya/user-is-surya",
-   "branch": "main",
-   "languages": {
-    "Python": 53601
-   },
-   "deps": []
-  },
-  {
    "name": "sage-seva",
    "full": "user-is-surya/sage-seva",
    "description": "Say it in your language, see exactly what gets submitted: an Indic voice agent for e-service forms with a name-consistency guard, action-bound consent and tamper-evident receipts.",
@@ -34,7 +14,7 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-11-25T18:02:54Z",
+   "pushed_at": "2026-12-01T16:33:54Z",
    "fork": false,
    "archived": false,
    "private": false,
@@ -58,6 +38,26 @@
     "rapidfuzz",
     "uvicorn"
    ]
+  },
+  {
+   "name": "user-is-surya",
+   "full": "user-is-surya/user-is-surya",
+   "description": null,
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "homepage": "",
+   "pushed_at": "2026-12-01T05:19:55Z",
+   "fork": false,
+   "archived": false,
+   "private": false,
+   "url": "https://github.com/user-is-surya/user-is-surya",
+   "branch": "main",
+   "languages": {
+    "Python": 53601
+   },
+   "deps": []
   },
   {
    "name": "Exploration_in_AI",
@@ -275,7 +275,7 @@
   }
  ],
  "calendar": {
-  "total": 83,
+  "total": 84,
   "days": [
    {
     "date": "2025-11-30",
@@ -2109,6 +2109,11 @@
    },
    {
     "date": "2026-12-01",
+    "count": 1,
+    "level": 1
+   },
+   {
+    "date": "2026-12-02",
     "count": 0,
     "level": 0
    }
