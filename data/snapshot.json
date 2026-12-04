@@ -6,6 +6,58 @@
  },
  "repos": [
   {
+   "name": "Exploration_in_AI",
+   "full": "user-is-surya/Exploration_in_AI",
+   "description": null,
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "homepage": "",
+   "pushed_at": "2026-12-03T09:06:58Z",
+   "fork": false,
+   "archived": false,
+   "private": false,
+   "url": "https://github.com/user-is-surya/Exploration_in_AI",
+   "branch": "main",
+   "languages": {
+    "Python": 14531
+   },
+   "deps": []
+  },
+  {
+   "name": "klarify-prototype",
+   "full": "user-is-surya/klarify-prototype",
+   "description": "Klarify sound-alert prototype (ESP32 + phone portal)",
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "homepage": "",
+   "pushed_at": "2026-12-03T05:35:20Z",
+   "fork": false,
+   "archived": false,
+   "private": false,
+   "url": "https://github.com/user-is-surya/klarify-prototype",
+   "branch": "main",
+   "languages": {
+    "Python": 63706,
+    "C": 35938,
+    "C++": 32929,
+    "HTML": 23626,
+    "Batchfile": 2707
+   },
+   "deps": [
+    "esptool",
+    "numpy",
+    "platformio",
+    "pyinstaller",
+    "pyserial",
+    "pytest",
+    "scikit-learn"
+   ]
+  },
+  {
    "name": "user-is-surya",
    "full": "user-is-surya/user-is-surya",
    "description": null,
@@ -14,7 +66,7 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-02T00:47:23Z",
+   "pushed_at": "2026-12-03T01:21:32Z",
    "fork": false,
    "archived": false,
    "private": false,
@@ -57,58 +109,6 @@
     "python-multipart",
     "rapidfuzz",
     "uvicorn"
-   ]
-  },
-  {
-   "name": "Exploration_in_AI",
-   "full": "user-is-surya/Exploration_in_AI",
-   "description": null,
-   "language": "Python",
-   "stars": 0,
-   "forks": 0,
-   "topics": [],
-   "homepage": "",
-   "pushed_at": "2026-11-25T01:52:34Z",
-   "fork": false,
-   "archived": false,
-   "private": false,
-   "url": "https://github.com/user-is-surya/Exploration_in_AI",
-   "branch": "main",
-   "languages": {
-    "Python": 5398
-   },
-   "deps": []
-  },
-  {
-   "name": "klarify-prototype",
-   "full": "user-is-surya/klarify-prototype",
-   "description": "Klarify sound-alert prototype (ESP32 + phone portal)",
-   "language": "Python",
-   "stars": 0,
-   "forks": 0,
-   "topics": [],
-   "homepage": "",
-   "pushed_at": "2026-11-20T09:07:30Z",
-   "fork": false,
-   "archived": false,
-   "private": false,
-   "url": "https://github.com/user-is-surya/klarify-prototype",
-   "branch": "main",
-   "languages": {
-    "Python": 63706,
-    "C": 35938,
-    "C++": 32929,
-    "HTML": 23626,
-    "Batchfile": 2707
-   },
-   "deps": [
-    "esptool",
-    "numpy",
-    "platformio",
-    "pyinstaller",
-    "pyserial",
-    "pytest",
-    "scikit-learn"
    ]
   },
   {
@@ -275,7 +275,7 @@
   }
  ],
  "calendar": {
-  "total": 84,
+  "total": 88,
   "days": [
    {
     "date": "2025-11-30",
@@ -2054,7 +2054,7 @@
    },
    {
     "date": "2026-11-20",
-    "count": 6,
+    "count": 9,
     "level": 4
    },
    {
@@ -2119,12 +2119,23 @@
    },
    {
     "date": "2026-12-03",
+    "count": 1,
+    "level": 1
+   },
+   {
+    "date": "2026-12-04",
     "count": 0,
     "level": 0
    }
   ]
  },
  "events": [
+  {
+   "repo": "klarify-prototype",
+   "sha": "6721ca319e234747d57d28634612fabae380a47e",
+   "msg": "v1.2: over-the-air updates and a new portal UI",
+   "time": "2026-12-03T05:35:20Z"
+  },
   {
    "repo": "sage-seva",
    "sha": "2a2f2b4dda45593f30c3eac2fdd542d275b4800e",
@@ -2154,12 +2165,6 @@
    "sha": "6e5dda5b967185ad8bc7411ff3da26a12d748437",
    "msg": "Add student data analysis script with EDAy",
    "time": "2026-11-25T01:52:34Z"
-  },
-  {
-   "repo": "Exploration_in_AI",
-   "sha": "a3852c0ebe29ab96256f86d7b3d7df65e4654459",
-   "msg": "Add Pandas Series and DataFrame for student marks",
-   "time": "2026-11-25T01:50:59Z"
   }
  ]
 }
