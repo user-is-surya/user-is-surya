@@ -1,10 +1,28 @@
 {
  "user": {
   "name": "Surya B",
-  "public_repos": 8,
+  "public_repos": 9,
   "followers": 0
  },
  "repos": [
+  {
+   "name": "iqoo-knot",
+   "full": "user-is-surya/iqoo-knot",
+   "description": null,
+   "language": null,
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "homepage": "",
+   "pushed_at": "2026-12-14T16:57:25Z",
+   "fork": false,
+   "archived": false,
+   "private": false,
+   "url": "https://github.com/user-is-surya/iqoo-knot",
+   "branch": "main",
+   "languages": {},
+   "deps": []
+  },
   {
    "name": "user-is-surya",
    "full": "user-is-surya/user-is-surya",
@@ -14,7 +32,7 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-13T20:40:06Z",
+   "pushed_at": "2026-12-14T09:17:05Z",
    "fork": false,
    "archived": false,
    "private": false,
@@ -240,8 +258,8 @@
     0,
     0,
     0,
-    24,
-    2,
+    26,
+    0,
     0,
     0,
     0,
@@ -275,7 +293,7 @@
   }
  ],
  "calendar": {
-  "total": 88,
+  "total": 89,
   "days": [
    {
     "date": "2025-12-14",
@@ -2104,12 +2122,23 @@
    },
    {
     "date": "2026-12-14",
+    "count": 1,
+    "level": 1
+   },
+   {
+    "date": "2026-12-15",
     "count": 0,
     "level": 0
    }
   ]
  },
  "events": [
+  {
+   "repo": "iqoo-knot",
+   "sha": "d6b450615d5a11bb7326d630972ee6339935b826",
+   "msg": "shorter readme, removed docs folder",
+   "time": "2026-12-14T16:57:09Z"
+  },
   {
    "repo": "klarify-prototype",
    "sha": "6721ca319e234747d57d28634612fabae380a47e",
@@ -2139,12 +2168,6 @@
    "sha": "57be781177bbd988fd56e8e8977aff754e408a48",
    "msg": "Fix consent/submit failures, closed-window recovery, short replies, speech stop/mute; redesigned UI and mock portal; verified end to end",
    "time": "2026-11-25T18:02:55Z"
-  },
-  {
-   "repo": "Exploration_in_AI",
-   "sha": "6e5dda5b967185ad8bc7411ff3da26a12d748437",
-   "msg": "Add student data analysis script with EDAy",
-   "time": "2026-11-25T01:52:34Z"
   }
  ]
 }
