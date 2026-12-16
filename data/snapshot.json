@@ -6,6 +6,26 @@
  },
  "repos": [
   {
+   "name": "user-is-surya",
+   "full": "user-is-surya/user-is-surya",
+   "description": null,
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "homepage": "",
+   "pushed_at": "2026-12-15T09:12:44Z",
+   "fork": false,
+   "archived": false,
+   "private": false,
+   "url": "https://github.com/user-is-surya/user-is-surya",
+   "branch": "main",
+   "languages": {
+    "Python": 53601
+   },
+   "deps": []
+  },
+  {
    "name": "iqoo-knot",
    "full": "user-is-surya/iqoo-knot",
    "description": null,
@@ -21,26 +41,6 @@
    "url": "https://github.com/user-is-surya/iqoo-knot",
    "branch": "main",
    "languages": {},
-   "deps": []
-  },
-  {
-   "name": "user-is-surya",
-   "full": "user-is-surya/user-is-surya",
-   "description": null,
-   "language": "Python",
-   "stars": 0,
-   "forks": 0,
-   "topics": [],
-   "homepage": "",
-   "pushed_at": "2026-12-14T09:17:05Z",
-   "fork": false,
-   "archived": false,
-   "private": false,
-   "url": "https://github.com/user-is-surya/user-is-surya",
-   "branch": "main",
-   "languages": {
-    "Python": 53601
-   },
    "deps": []
   },
   {
@@ -2129,10 +2129,27 @@
     "date": "2026-12-15",
     "count": 0,
     "level": 0
+   },
+   {
+    "date": "2026-12-16",
+    "count": 0,
+    "level": 0
    }
   ]
  },
  "events": [
+  {
+   "repo": "iqoo-knot",
+   "sha": "71ddc9d47131e4b6bee32f39841513d3795d89c9",
+   "msg": "rewrite readme",
+   "time": "2026-12-14T16:57:26Z"
+  },
+  {
+   "repo": "iqoo-knot",
+   "sha": "d9fcde7662a2582e199d3d46bb6dbd7e76392934",
+   "msg": "Rename tagline to Knot: Select. Remember. Do.",
+   "time": "2026-12-14T16:47:35Z"
+  },
   {
    "repo": "iqoo-knot",
    "sha": "d6b450615d5a11bb7326d630972ee6339935b826",
@@ -2156,18 +2173,6 @@
    "sha": "82f5812da20153cbb1ee2996cb035b42b620963e",
    "msg": "Name guard: block merging different people with similar names; add evaluation, README, requirements",
    "time": "2026-11-25T16:49:08Z"
-  },
-  {
-   "repo": "sage-seva",
-   "sha": "12ff8a773414ef757dd946ca1a2fcbe04fc834d6",
-   "msg": "Reliability: shared Gemini client, model fallback chain with 25s timeouts, English slots for forms, no invented steps; English default UI, parallel document reading",
-   "time": "2026-11-25T17:02:39Z"
-  },
-  {
-   "repo": "sage-seva",
-   "sha": "57be781177bbd988fd56e8e8977aff754e408a48",
-   "msg": "Fix consent/submit failures, closed-window recovery, short replies, speech stop/mute; redesigned UI and mock portal; verified end to end",
-   "time": "2026-11-25T18:02:55Z"
   }
  ]
 }
