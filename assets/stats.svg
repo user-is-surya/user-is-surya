@@ -20,7 +20,7 @@
 <text x="278" y="164" font-size="13" font-weight="700" fill="#E6E7EA" text-anchor="end">9</text>
 <rect x="25" y="185" width="8" height="8" rx="2" fill="#E10600"/>
 <text x="44" y="194" font-size="13" fill="#8B8F97">Stars earned</text>
-<text x="278" y="194" font-size="13" font-weight="700" fill="#E6E7EA" text-anchor="end">0</text>
+<text x="278" y="194" font-size="13" font-weight="700" fill="#E6E7EA" text-anchor="end">1</text>
 <circle cx="388" cy="118" r="46" fill="none" stroke="#2A2C31" stroke-width="7"/>
 <circle cx="388" cy="118" r="46" fill="none" stroke="#E10600" stroke-width="7" stroke-linecap="round" stroke-dasharray="10.29 289.03" transform="rotate(-90 388 118)"/>
 <g><circle cx="388" cy="72" r="3.6" fill="#fff"/><animateTransform attributeName="transform" type="rotate" from="0 388 118" to="360 388 118" dur="6s" repeatCount="indefinite"/></g>

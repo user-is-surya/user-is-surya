@@ -10,18 +10,18 @@
    "full": "user-is-surya/iqoo-knot",
    "description": null,
    "language": "Kotlin",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-17T08:51:58Z",
+   "pushed_at": "2026-12-17T15:25:14Z",
    "fork": false,
    "archived": false,
    "private": false,
    "url": "https://github.com/user-is-surya/iqoo-knot",
    "branch": "main",
    "languages": {
-    "Kotlin": 35875
+    "Kotlin": 425893
    },
    "deps": []
   },
@@ -34,7 +34,7 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-17T03:59:33Z",
+   "pushed_at": "2026-12-17T12:08:09Z",
    "fork": false,
    "archived": false,
    "private": false,
@@ -2147,6 +2147,12 @@
  "events": [
   {
    "repo": "iqoo-knot",
+   "sha": "44566cfa006a8d28eebeae441357117e6d1592fd",
+   "msg": "model bench for gemma on the phone, fix hold to knot crash when the session is already hidden",
+   "time": "2026-12-17T08:51:58Z"
+  },
+  {
+   "repo": "iqoo-knot",
    "sha": "a4ff111b9d310fbbcd23f6fe3f27bb2f3f971c58",
    "msg": "show remember/do in gmail and messages too (they only list apps they can see)",
    "time": "2026-12-17T08:04:10Z"
@@ -2174,12 +2180,6 @@
    "sha": "6721ca319e234747d57d28634612fabae380a47e",
    "msg": "v1.2: over-the-air updates and a new portal UI",
    "time": "2026-12-03T05:35:20Z"
-  },
-  {
-   "repo": "sage-seva",
-   "sha": "2a2f2b4dda45593f30c3eac2fdd542d275b4800e",
-   "msg": "Docs: team details",
-   "time": "2026-11-25T18:00:59Z"
   }
  ]
 }
