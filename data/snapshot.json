@@ -6,6 +6,26 @@
  },
  "repos": [
   {
+   "name": "iqoo-knot",
+   "full": "user-is-surya/iqoo-knot",
+   "description": null,
+   "language": "Kotlin",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "homepage": "",
+   "pushed_at": "2026-12-17T08:51:58Z",
+   "fork": false,
+   "archived": false,
+   "private": false,
+   "url": "https://github.com/user-is-surya/iqoo-knot",
+   "branch": "main",
+   "languages": {
+    "Kotlin": 35875
+   },
+   "deps": []
+  },
+  {
    "name": "user-is-surya",
    "full": "user-is-surya/user-is-surya",
    "description": null,
@@ -14,7 +34,7 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-16T23:39:25Z",
+   "pushed_at": "2026-12-17T03:59:33Z",
    "fork": false,
    "archived": false,
    "private": false,
@@ -23,24 +43,6 @@
    "languages": {
     "Python": 53601
    },
-   "deps": []
-  },
-  {
-   "name": "iqoo-knot",
-   "full": "user-is-surya/iqoo-knot",
-   "description": null,
-   "language": null,
-   "stars": 0,
-   "forks": 0,
-   "topics": [],
-   "homepage": "",
-   "pushed_at": "2026-12-14T16:57:25Z",
-   "fork": false,
-   "archived": false,
-   "private": false,
-   "url": "https://github.com/user-is-surya/iqoo-knot",
-   "branch": "main",
-   "languages": {},
    "deps": []
   },
   {
@@ -2145,6 +2147,12 @@
  "events": [
   {
    "repo": "iqoo-knot",
+   "sha": "a4ff111b9d310fbbcd23f6fe3f27bb2f3f971c58",
+   "msg": "show remember/do in gmail and messages too (they only list apps they can see)",
+   "time": "2026-12-17T08:04:10Z"
+  },
+  {
+   "repo": "iqoo-knot",
    "sha": "71ddc9d47131e4b6bee32f39841513d3795d89c9",
    "msg": "rewrite readme",
    "time": "2026-12-14T16:57:26Z"
@@ -2172,12 +2180,6 @@
    "sha": "2a2f2b4dda45593f30c3eac2fdd542d275b4800e",
    "msg": "Docs: team details",
    "time": "2026-11-25T18:00:59Z"
-  },
-  {
-   "repo": "sage-seva",
-   "sha": "82f5812da20153cbb1ee2996cb035b42b620963e",
-   "msg": "Name guard: block merging different people with similar names; add evaluation, README, requirements",
-   "time": "2026-11-25T16:49:08Z"
   }
  ]
 }
