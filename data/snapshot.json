@@ -14,7 +14,7 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-17T19:28:44Z",
+   "pushed_at": "2026-12-18T00:04:41Z",
    "fork": false,
    "archived": false,
    "private": false,
@@ -2152,6 +2152,12 @@
  "events": [
   {
    "repo": "iqoo-knot",
+   "sha": "9a746e0536cbbd6963426a22fce487ac9d43be18",
+   "msg": "hold to knot reads the screen through knot screen reading (works on whatsapp)",
+   "time": "2026-12-17T08:27:52Z"
+  },
+  {
+   "repo": "iqoo-knot",
    "sha": "44566cfa006a8d28eebeae441357117e6d1592fd",
    "msg": "model bench for gemma on the phone, fix hold to knot crash when the session is already hidden",
    "time": "2026-12-17T08:51:58Z"
@@ -2179,12 +2185,6 @@
    "sha": "d6b450615d5a11bb7326d630972ee6339935b826",
    "msg": "shorter readme, removed docs folder",
    "time": "2026-12-14T16:57:09Z"
-  },
-  {
-   "repo": "klarify-prototype",
-   "sha": "6721ca319e234747d57d28634612fabae380a47e",
-   "msg": "v1.2: over-the-air updates and a new portal UI",
-   "time": "2026-12-03T05:35:20Z"
   }
  ]
 }
