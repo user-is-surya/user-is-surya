@@ -33,8 +33,6 @@
 <img src="https://img.shields.io/badge/JavaScript-1B1D21?style=for-the-badge&amp;logo=javascript&amp;logoColor=E10600" alt="JavaScript">
 <img src="https://img.shields.io/badge/TypeScript-1B1D21?style=for-the-badge&amp;logo=typescript&amp;logoColor=E10600" alt="TypeScript">
 <img src="https://img.shields.io/badge/HTML-1B1D21?style=for-the-badge&amp;logo=html5&amp;logoColor=E10600" alt="HTML">
-<img src="https://img.shields.io/badge/C-1B1D21?style=for-the-badge&amp;logo=c&amp;logoColor=E10600" alt="C">
-<img src="https://img.shields.io/badge/CSS-1B1D21?style=for-the-badge&amp;logo=css3&amp;logoColor=E10600" alt="CSS">
 <br>
 <img src="https://img.shields.io/badge/NumPy-1B1D21?style=for-the-badge&amp;logo=numpy&amp;logoColor=E10600" alt="NumPy">
 <img src="https://img.shields.io/badge/scikit--learn-1B1D21?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=E10600" alt="scikit-learn">
