@@ -14,14 +14,14 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-19T11:07:13Z",
+   "pushed_at": "2026-12-19T13:40:16Z",
    "fork": false,
    "archived": false,
    "private": false,
    "url": "https://github.com/user-is-surya/iqoo-knot",
    "branch": "main",
    "languages": {
-    "Kotlin": 914815
+    "Kotlin": 985214
    },
    "deps": []
   },
@@ -34,7 +34,7 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-19T03:15:36Z",
+   "pushed_at": "2026-12-19T11:15:49Z",
    "fork": false,
    "archived": false,
    "private": false,
@@ -2157,6 +2157,12 @@
  "events": [
   {
    "repo": "iqoo-knot",
+   "sha": "58a571776d5e70e97be9edd620cbd08990b729ff",
+   "msg": "voice notes: they pay you back is owed to you, only for the money knot; don't hang if gemma gets stuck",
+   "time": "2026-12-18T15:02:13Z"
+  },
+  {
+   "repo": "iqoo-knot",
    "sha": "9a746e0536cbbd6963426a22fce487ac9d43be18",
    "msg": "hold to knot reads the screen through knot screen reading (works on whatsapp)",
    "time": "2026-12-17T08:27:52Z"
@@ -2184,12 +2190,6 @@
    "sha": "d9fcde7662a2582e199d3d46bb6dbd7e76392934",
    "msg": "Rename tagline to Knot: Select. Remember. Do.",
    "time": "2026-12-14T16:47:35Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "d6b450615d5a11bb7326d630972ee6339935b826",
-   "msg": "shorter readme, removed docs folder",
-   "time": "2026-12-14T16:57:09Z"
   }
  ]
 }
