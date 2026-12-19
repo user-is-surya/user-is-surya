@@ -14,14 +14,14 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-19T13:40:16Z",
+   "pushed_at": "2026-12-19T17:55:46Z",
    "fork": false,
    "archived": false,
    "private": false,
    "url": "https://github.com/user-is-surya/iqoo-knot",
    "branch": "main",
    "languages": {
-    "Kotlin": 985214
+    "Kotlin": 1029096
    },
    "deps": []
   },
@@ -34,7 +34,7 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-19T11:15:49Z",
+   "pushed_at": "2026-12-19T16:18:12Z",
    "fork": false,
    "archived": false,
    "private": false,
@@ -2157,6 +2157,12 @@
  "events": [
   {
    "repo": "iqoo-knot",
+   "sha": "28ff7712a4ab4b6ff25eb51a881a593d5890cb86",
+   "msg": "gemma eval on the m35, let clear rule cues beat generic gemma types",
+   "time": "2026-12-18T17:38:06Z"
+  },
+  {
+   "repo": "iqoo-knot",
    "sha": "58a571776d5e70e97be9edd620cbd08990b729ff",
    "msg": "voice notes: they pay you back is owed to you, only for the money knot; don't hang if gemma gets stuck",
    "time": "2026-12-18T15:02:13Z"
@@ -2184,12 +2190,6 @@
    "sha": "71ddc9d47131e4b6bee32f39841513d3795d89c9",
    "msg": "rewrite readme",
    "time": "2026-12-14T16:57:26Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "d9fcde7662a2582e199d3d46bb6dbd7e76392934",
-   "msg": "Rename tagline to Knot: Select. Remember. Do.",
-   "time": "2026-12-14T16:47:35Z"
   }
  ]
 }
