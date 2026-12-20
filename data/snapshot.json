@@ -6,6 +6,26 @@
  },
  "repos": [
   {
+   "name": "user-is-surya",
+   "full": "user-is-surya/user-is-surya",
+   "description": null,
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "homepage": "",
+   "pushed_at": "2026-12-20T15:06:56Z",
+   "fork": false,
+   "archived": false,
+   "private": false,
+   "url": "https://github.com/user-is-surya/user-is-surya",
+   "branch": "main",
+   "languages": {
+    "Python": 53601
+   },
+   "deps": []
+  },
+  {
    "name": "iqoo-knot",
    "full": "user-is-surya/iqoo-knot",
    "description": "Knot: Select. Remember. Do. An on-phone helper that remembers the promises in your messages and follows up. Offline, Gemma 4 on Android.",
@@ -31,26 +51,6 @@
    "branch": "main",
    "languages": {
     "Kotlin": 1227065
-   },
-   "deps": []
-  },
-  {
-   "name": "user-is-surya",
-   "full": "user-is-surya/user-is-surya",
-   "description": null,
-   "language": "Python",
-   "stars": 0,
-   "forks": 0,
-   "topics": [],
-   "homepage": "",
-   "pushed_at": "2026-12-20T08:59:29Z",
-   "fork": false,
-   "archived": false,
-   "private": false,
-   "url": "https://github.com/user-is-surya/user-is-surya",
-   "branch": "main",
-   "languages": {
-    "Python": 53601
    },
    "deps": []
   },
@@ -2136,6 +2136,18 @@
  "events": [
   {
    "repo": "iqoo-knot",
+   "sha": "b02c1a6f888e76c95ea5fc5d4f09d0f7e51190f4",
+   "msg": "pilot: tick boxes aren't buttons",
+   "time": "2026-12-19T11:07:14Z"
+  },
+  {
+   "repo": "iqoo-knot",
+   "sha": "7ae39d41ac3d0e7a01a7d6d984486c1df84bf56a",
+   "msg": "keep the amount on the money knot only",
+   "time": "2026-12-19T09:46:37Z"
+  },
+  {
+   "repo": "iqoo-knot",
    "sha": "9acb40f70da3a0ccf237c9203c0c2c919aa32d8b",
    "msg": "eval: gemma e2b on the m35, 187 messages",
    "time": "2026-12-19T21:41:32Z"
@@ -2157,18 +2169,6 @@
    "sha": "cb7700738d14d370e17001ebe2fc0bb8a88ebd87",
    "msg": "new look: paper theme, loop glyph, tie and untie moments, cleaner sheet and ledger",
    "time": "2026-12-19T17:17:48Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "5d072504bd33a3a28c5a74425798b20f63c5018e",
-   "msg": "tier 0 and scam guard in indian languages, holdout eval set",
-   "time": "2026-12-18T16:13:50Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "28ff7712a4ab4b6ff25eb51a881a593d5890cb86",
-   "msg": "gemma eval on the m35, let clear rule cues beat generic gemma types",
-   "time": "2026-12-18T17:38:06Z"
   }
  ]
 }
