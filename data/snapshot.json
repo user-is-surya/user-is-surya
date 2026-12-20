@@ -8,20 +8,29 @@
   {
    "name": "iqoo-knot",
    "full": "user-is-surya/iqoo-knot",
-   "description": null,
+   "description": "Knot: Select. Remember. Do. An on-phone helper that remembers the promises in your messages and follows up. Offline, Gemma 4 on Android.",
    "language": "Kotlin",
    "stars": 1,
    "forks": 0,
-   "topics": [],
-   "homepage": "",
-   "pushed_at": "2026-12-20T08:51:23Z",
+   "topics": [
+    "android",
+    "gemma",
+    "iqoo-builders-cup",
+    "jetpack-compose",
+    "kotlin",
+    "litert",
+    "offline-first",
+    "on-device-ai"
+   ],
+   "homepage": "https://github.com/user-is-surya/iqoo-knot/releases/latest",
+   "pushed_at": "2026-12-20T13:43:11Z",
    "fork": false,
    "archived": false,
    "private": false,
    "url": "https://github.com/user-is-surya/iqoo-knot",
    "branch": "main",
    "languages": {
-    "Kotlin": 1078002
+    "Kotlin": 1227065
    },
    "deps": []
   },
@@ -34,7 +43,7 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-20T02:57:50Z",
+   "pushed_at": "2026-12-20T08:59:29Z",
    "fork": false,
    "archived": false,
    "private": false,
@@ -2127,6 +2136,18 @@
  "events": [
   {
    "repo": "iqoo-knot",
+   "sha": "9acb40f70da3a0ccf237c9203c0c2c919aa32d8b",
+   "msg": "eval: gemma e2b on the m35, 187 messages",
+   "time": "2026-12-19T21:41:32Z"
+  },
+  {
+   "repo": "iqoo-knot",
+   "sha": "82c252b8a128206adf32477d7e98c399a02e30d5",
+   "msg": "eval summary after merging level-d",
+   "time": "2026-12-19T06:52:13Z"
+  },
+  {
+   "repo": "iqoo-knot",
    "sha": "69ee30e17caa183d6fee0a41dc89419609bb9c49",
    "msg": "eval run 3 on the m35 after the tamil fix",
    "time": "2026-12-19T06:02:01Z"
@@ -2148,18 +2169,6 @@
    "sha": "28ff7712a4ab4b6ff25eb51a881a593d5890cb86",
    "msg": "gemma eval on the m35, let clear rule cues beat generic gemma types",
    "time": "2026-12-18T17:38:06Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "58a571776d5e70e97be9edd620cbd08990b729ff",
-   "msg": "voice notes: they pay you back is owed to you, only for the money knot; don't hang if gemma gets stuck",
-   "time": "2026-12-18T15:02:13Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "9a746e0536cbbd6963426a22fce487ac9d43be18",
-   "msg": "hold to knot reads the screen through knot screen reading (works on whatsapp)",
-   "time": "2026-12-17T08:27:52Z"
   }
  ]
 }
