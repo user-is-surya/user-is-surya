@@ -14,14 +14,14 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-20T02:50:01Z",
+   "pushed_at": "2026-12-20T08:51:23Z",
    "fork": false,
    "archived": false,
    "private": false,
    "url": "https://github.com/user-is-surya/iqoo-knot",
    "branch": "main",
    "languages": {
-    "Kotlin": 1076242
+    "Kotlin": 1078002
    },
    "deps": []
   },
@@ -34,7 +34,7 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-19T23:39:50Z",
+   "pushed_at": "2026-12-20T02:57:50Z",
    "fork": false,
    "archived": false,
    "private": false,
@@ -2127,6 +2127,24 @@
  "events": [
   {
    "repo": "iqoo-knot",
+   "sha": "69ee30e17caa183d6fee0a41dc89419609bb9c49",
+   "msg": "eval run 3 on the m35 after the tamil fix",
+   "time": "2026-12-19T06:02:01Z"
+  },
+  {
+   "repo": "iqoo-knot",
+   "sha": "cb7700738d14d370e17001ebe2fc0bb8a88ebd87",
+   "msg": "new look: paper theme, loop glyph, tie and untie moments, cleaner sheet and ledger",
+   "time": "2026-12-19T17:17:48Z"
+  },
+  {
+   "repo": "iqoo-knot",
+   "sha": "5d072504bd33a3a28c5a74425798b20f63c5018e",
+   "msg": "tier 0 and scam guard in indian languages, holdout eval set",
+   "time": "2026-12-18T16:13:50Z"
+  },
+  {
+   "repo": "iqoo-knot",
    "sha": "28ff7712a4ab4b6ff25eb51a881a593d5890cb86",
    "msg": "gemma eval on the m35, let clear rule cues beat generic gemma types",
    "time": "2026-12-18T17:38:06Z"
@@ -2142,24 +2160,6 @@
    "sha": "9a746e0536cbbd6963426a22fce487ac9d43be18",
    "msg": "hold to knot reads the screen through knot screen reading (works on whatsapp)",
    "time": "2026-12-17T08:27:52Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "44566cfa006a8d28eebeae441357117e6d1592fd",
-   "msg": "model bench for gemma on the phone, fix hold to knot crash when the session is already hidden",
-   "time": "2026-12-17T08:51:58Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "a4ff111b9d310fbbcd23f6fe3f27bb2f3f971c58",
-   "msg": "show remember/do in gmail and messages too (they only list apps they can see)",
-   "time": "2026-12-17T08:04:10Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "71ddc9d47131e4b6bee32f39841513d3795d89c9",
-   "msg": "rewrite readme",
-   "time": "2026-12-14T16:57:26Z"
   }
  ]
 }
