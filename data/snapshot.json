@@ -14,7 +14,7 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-20T15:06:56Z",
+   "pushed_at": "2026-12-20T20:56:42Z",
    "fork": false,
    "archived": false,
    "private": false,
@@ -268,8 +268,8 @@
     0,
     0,
     0,
-    0,
-    26,
+    24,
+    2,
     0,
     0,
     0,
@@ -1049,7 +1049,7 @@
    {
     "date": "2026-05-18",
     "count": 4,
-    "level": 3
+    "level": 2
    },
    {
     "date": "2026-05-19",
@@ -1679,12 +1679,12 @@
    {
     "date": "2026-09-21",
     "count": 5,
-    "level": 4
+    "level": 3
    },
    {
     "date": "2026-09-22",
     "count": 6,
-    "level": 4
+    "level": 3
    },
    {
     "date": "2026-09-23",
@@ -1849,7 +1849,7 @@
    {
     "date": "2026-10-25",
     "count": 5,
-    "level": 4
+    "level": 3
    },
    {
     "date": "2026-10-26",
@@ -1894,7 +1894,7 @@
    {
     "date": "2026-11-03",
     "count": 2,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-11-04",
@@ -2130,10 +2130,33 @@
     "date": "2026-12-20",
     "count": 0,
     "level": 0
+   },
+   {
+    "date": "2026-12-21",
+    "count": 0,
+    "level": 0
    }
   ]
  },
  "events": [
+  {
+   "repo": "iqoo-knot",
+   "sha": "cb5fe15fea4fed066c426819d761a23ede3e0106",
+   "msg": "polish pass: big text, share entries, agent card, brand buttons everywhere",
+   "time": "2026-12-19T17:55:46Z"
+  },
+  {
+   "repo": "iqoo-knot",
+   "sha": "d34ff0f42610ef795da57e946bed67e271eb3919",
+   "msg": "gemma path: a friend paying back is an iou, a credited refund is a receipt; eval reads indian digits",
+   "time": "2026-12-19T21:22:14Z"
+  },
+  {
+   "repo": "iqoo-knot",
+   "sha": "1bc607853c573fe9c74bf678ff0a6f2c65bbff5f",
+   "msg": "eval: stress set, party/ids/action scores, not-in-text rate",
+   "time": "2026-12-19T21:03:32Z"
+  },
   {
    "repo": "iqoo-knot",
    "sha": "b02c1a6f888e76c95ea5fc5d4f09d0f7e51190f4",
@@ -2151,24 +2174,6 @@
    "sha": "9acb40f70da3a0ccf237c9203c0c2c919aa32d8b",
    "msg": "eval: gemma e2b on the m35, 187 messages",
    "time": "2026-12-19T21:41:32Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "82c252b8a128206adf32477d7e98c399a02e30d5",
-   "msg": "eval summary after merging level-d",
-   "time": "2026-12-19T06:52:13Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "69ee30e17caa183d6fee0a41dc89419609bb9c49",
-   "msg": "eval run 3 on the m35 after the tamil fix",
-   "time": "2026-12-19T06:02:01Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "cb7700738d14d370e17001ebe2fc0bb8a88ebd87",
-   "msg": "new look: paper theme, loop glyph, tie and untie moments, cleaner sheet and ledger",
-   "time": "2026-12-19T17:17:48Z"
   }
  ]
 }
