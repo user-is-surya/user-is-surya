@@ -14,7 +14,7 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-21T00:07:00Z",
+   "pushed_at": "2026-12-21T09:55:48Z",
    "fork": false,
    "archived": false,
    "private": false,
@@ -2141,6 +2141,24 @@
  "events": [
   {
    "repo": "iqoo-knot",
+   "sha": "71d46b7dc46eeb41f13d2b7295246431da5d194d",
+   "msg": "readme and release notes for 1.1",
+   "time": "2026-12-20T08:51:24Z"
+  },
+  {
+   "repo": "iqoo-knot",
+   "sha": "df271b87c814442fee757eb246c19eead3060495",
+   "msg": "readme for round 2: real screenshots, numbers, demo kit",
+   "time": "2026-12-20T04:27:52Z"
+  },
+  {
+   "repo": "iqoo-knot",
+   "sha": "c25d0281a398f917568100bf535cbc9c409bb3a5",
+   "msg": "readme: link the full install and testing guide",
+   "time": "2026-12-20T05:07:22Z"
+  },
+  {
+   "repo": "iqoo-knot",
    "sha": "d72d3e4ee13e93d2a96dfd34c9e9ebb9c30370bc",
    "msg": "wifi with a password stays wifi, whatever the model says",
    "time": "2026-12-20T02:50:01Z"
@@ -2156,24 +2174,6 @@
    "sha": "f31d211a43e5ac1484df101bcc24765f8763d5ac",
    "msg": "rules: sender is the other side, credited is not a new refund, call me back, order and wifi shapes, otp wording",
    "time": "2026-12-19T21:08:12Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "49e0ce3d27ca479f02850a298f77b55291ac44f0",
-   "msg": "rules find the place, so directions work without the model",
-   "time": "2026-12-19T21:25:49Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "cb5fe15fea4fed066c426819d761a23ede3e0106",
-   "msg": "polish pass: big text, share entries, agent card, brand buttons everywhere",
-   "time": "2026-12-19T17:55:46Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "d34ff0f42610ef795da57e946bed67e271eb3919",
-   "msg": "gemma path: a friend paying back is an iou, a credited refund is a receipt; eval reads indian digits",
-   "time": "2026-12-19T21:22:14Z"
   }
  ]
 }
