@@ -14,7 +14,7 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-20T20:56:42Z",
+   "pushed_at": "2026-12-21T00:07:00Z",
    "fork": false,
    "archived": false,
    "private": false,
@@ -2141,6 +2141,30 @@
  "events": [
   {
    "repo": "iqoo-knot",
+   "sha": "d72d3e4ee13e93d2a96dfd34c9e9ebb9c30370bc",
+   "msg": "wifi with a password stays wifi, whatever the model says",
+   "time": "2026-12-20T02:50:01Z"
+  },
+  {
+   "repo": "iqoo-knot",
+   "sha": "fdf209f8dcefb59d5a00f726135bd2463071ee1a",
+   "msg": "label the english version",
+   "time": "2026-12-19T13:40:17Z"
+  },
+  {
+   "repo": "iqoo-knot",
+   "sha": "f31d211a43e5ac1484df101bcc24765f8763d5ac",
+   "msg": "rules: sender is the other side, credited is not a new refund, call me back, order and wifi shapes, otp wording",
+   "time": "2026-12-19T21:08:12Z"
+  },
+  {
+   "repo": "iqoo-knot",
+   "sha": "49e0ce3d27ca479f02850a298f77b55291ac44f0",
+   "msg": "rules find the place, so directions work without the model",
+   "time": "2026-12-19T21:25:49Z"
+  },
+  {
+   "repo": "iqoo-knot",
    "sha": "cb5fe15fea4fed066c426819d761a23ede3e0106",
    "msg": "polish pass: big text, share entries, agent card, brand buttons everywhere",
    "time": "2026-12-19T17:55:46Z"
@@ -2150,30 +2174,6 @@
    "sha": "d34ff0f42610ef795da57e946bed67e271eb3919",
    "msg": "gemma path: a friend paying back is an iou, a credited refund is a receipt; eval reads indian digits",
    "time": "2026-12-19T21:22:14Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "1bc607853c573fe9c74bf678ff0a6f2c65bbff5f",
-   "msg": "eval: stress set, party/ids/action scores, not-in-text rate",
-   "time": "2026-12-19T21:03:32Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "b02c1a6f888e76c95ea5fc5d4f09d0f7e51190f4",
-   "msg": "pilot: tick boxes aren't buttons",
-   "time": "2026-12-19T11:07:14Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "7ae39d41ac3d0e7a01a7d6d984486c1df84bf56a",
-   "msg": "keep the amount on the money knot only",
-   "time": "2026-12-19T09:46:37Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "9acb40f70da3a0ccf237c9203c0c2c919aa32d8b",
-   "msg": "eval: gemma e2b on the m35, 187 messages",
-   "time": "2026-12-19T21:41:32Z"
   }
  ]
 }
