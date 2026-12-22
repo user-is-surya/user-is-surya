@@ -14,7 +14,7 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2026-12-21T09:55:48Z",
+   "pushed_at": "2026-12-21T20:38:01Z",
    "fork": false,
    "archived": false,
    "private": false,
@@ -268,8 +268,8 @@
     0,
     0,
     0,
-    24,
-    2,
+    26,
+    0,
     0,
     0,
     0,
@@ -1049,7 +1049,7 @@
    {
     "date": "2026-05-18",
     "count": 4,
-    "level": 2
+    "level": 3
    },
    {
     "date": "2026-05-19",
@@ -1679,12 +1679,12 @@
    {
     "date": "2026-09-21",
     "count": 5,
-    "level": 3
+    "level": 4
    },
    {
     "date": "2026-09-22",
     "count": 6,
-    "level": 3
+    "level": 4
    },
    {
     "date": "2026-09-23",
@@ -1849,7 +1849,7 @@
    {
     "date": "2026-10-25",
     "count": 5,
-    "level": 3
+    "level": 4
    },
    {
     "date": "2026-10-26",
@@ -1894,7 +1894,7 @@
    {
     "date": "2026-11-03",
     "count": 2,
-    "level": 1
+    "level": 2
    },
    {
     "date": "2026-11-04",
@@ -2135,10 +2135,27 @@
     "date": "2026-12-21",
     "count": 0,
     "level": 0
+   },
+   {
+    "date": "2026-12-22",
+    "count": 0,
+    "level": 0
    }
   ]
  },
  "events": [
+  {
+   "repo": "iqoo-knot",
+   "sha": "b2244c91e072683c445e2609fa37e4c180bd792e",
+   "msg": "add round 2 deck",
+   "time": "2026-12-20T05:20:12Z"
+  },
+  {
+   "repo": "iqoo-knot",
+   "sha": "0ebeb7ef4455f0c5470d662aea7de7093166d17f",
+   "msg": "direct links to the videos and deck",
+   "time": "2026-12-20T13:43:11Z"
+  },
   {
    "repo": "iqoo-knot",
    "sha": "71d46b7dc46eeb41f13d2b7295246431da5d194d",
@@ -2162,18 +2179,6 @@
    "sha": "d72d3e4ee13e93d2a96dfd34c9e9ebb9c30370bc",
    "msg": "wifi with a password stays wifi, whatever the model says",
    "time": "2026-12-20T02:50:01Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "fdf209f8dcefb59d5a00f726135bd2463071ee1a",
-   "msg": "label the english version",
-   "time": "2026-12-19T13:40:17Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "f31d211a43e5ac1484df101bcc24765f8763d5ac",
-   "msg": "rules: sender is the other side, credited is not a new refund, call me back, order and wifi shapes, otp wording",
-   "time": "2026-12-19T21:08:12Z"
   }
  ]
 }
