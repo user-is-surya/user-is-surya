@@ -6,6 +6,38 @@
  },
  "repos": [
   {
+   "name": "klarify-prototype",
+   "full": "user-is-surya/klarify-prototype",
+   "description": "Klarify sound-alert prototype (ESP32 + phone portal)",
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "homepage": "",
+   "pushed_at": "2027-01-01T16:47:15Z",
+   "fork": false,
+   "archived": false,
+   "private": false,
+   "url": "https://github.com/user-is-surya/klarify-prototype",
+   "branch": "main",
+   "languages": {
+    "Python": 63706,
+    "C": 35938,
+    "C++": 32929,
+    "HTML": 23626,
+    "Batchfile": 2707
+   },
+   "deps": [
+    "esptool",
+    "numpy",
+    "platformio",
+    "pyinstaller",
+    "pyserial",
+    "pytest",
+    "scikit-learn"
+   ]
+  },
+  {
    "name": "user-is-surya",
    "full": "user-is-surya/user-is-surya",
    "description": null,
@@ -14,7 +46,7 @@
    "forks": 0,
    "topics": [],
    "homepage": "",
-   "pushed_at": "2027-01-01T01:45:08Z",
+   "pushed_at": "2027-01-01T10:30:12Z",
    "fork": false,
    "archived": false,
    "private": false,
@@ -73,38 +105,6 @@
     "Python": 14531
    },
    "deps": []
-  },
-  {
-   "name": "klarify-prototype",
-   "full": "user-is-surya/klarify-prototype",
-   "description": "Klarify sound-alert prototype (ESP32 + phone portal)",
-   "language": "Python",
-   "stars": 0,
-   "forks": 0,
-   "topics": [],
-   "homepage": "",
-   "pushed_at": "2026-12-03T05:35:20Z",
-   "fork": false,
-   "archived": false,
-   "private": false,
-   "url": "https://github.com/user-is-surya/klarify-prototype",
-   "branch": "main",
-   "languages": {
-    "Python": 63706,
-    "C": 35938,
-    "C++": 32929,
-    "HTML": 23626,
-    "Batchfile": 2707
-   },
-   "deps": [
-    "esptool",
-    "numpy",
-    "platformio",
-    "pyinstaller",
-    "pyserial",
-    "pytest",
-    "scikit-learn"
-   ]
   },
   {
    "name": "sage-seva",
@@ -2160,6 +2160,12 @@
  },
  "events": [
   {
+   "repo": "klarify-prototype",
+   "sha": "0fe95604c2dff9dd0fe9e07922ec9ade0421a3a4",
+   "msg": "README: app 2.1.0 has been built and run on an emulator",
+   "time": "2027-01-01T16:29:06Z"
+  },
+  {
    "repo": "iqoo-knot",
    "sha": "b2244c91e072683c445e2609fa37e4c180bd792e",
    "msg": "add round 2 deck",
@@ -2188,12 +2194,6 @@
    "sha": "c25d0281a398f917568100bf535cbc9c409bb3a5",
    "msg": "readme: link the full install and testing guide",
    "time": "2026-12-20T05:07:22Z"
-  },
-  {
-   "repo": "iqoo-knot",
-   "sha": "d72d3e4ee13e93d2a96dfd34c9e9ebb9c30370bc",
-   "msg": "wifi with a password stays wifi, whatever the model says",
-   "time": "2026-12-20T02:50:01Z"
   }
  ]
 }
